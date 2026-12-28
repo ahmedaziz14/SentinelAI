@@ -1,0 +1,19 @@
+01_data_profiling.ipynb
+
+1. Importation des bibliothèques
+2. Chargement du dataset
+3. Analyse générale
+4. Analyse statistique
+5. Détection des valeurs manquantes et doublons
+
+6. Visualisation initiale (EDA)
+   - Distribution des défaillances
+   - Histogrammes
+   - Boxplots
+   - Matrice de corrélation
+
+7. Sélection des colonnes
+8. Feature Engineering
+9. Nettoyage des données
+10. Visualisation après nettoyage
+11. Export du dataset propre
