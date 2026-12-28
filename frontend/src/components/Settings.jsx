@@ -19,13 +19,13 @@ import {
   Gauge,
   Target
 } from "lucide-react";
+import { API_BASE_URL } from "../api";
 
 
 // ============================================================
 // 1. API CONFIGURATION
 // ============================================================
 
-const API_BASE_URL = "http://127.0.0.1:8000";
 
 
 // ============================================================
@@ -148,9 +148,7 @@ export default function Settings() {
 
     try {
 
-      const response = await fetch(
-        `${API_BASE_URL}/model-info`
-      );
+      const response = await fetch(`${API_BASE_URL}/model-info`);
 
       if (!response.ok) {
         throw new Error(

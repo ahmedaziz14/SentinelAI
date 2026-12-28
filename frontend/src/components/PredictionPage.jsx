@@ -5,6 +5,7 @@
 import { useState } from "react";
 
 import { motion, AnimatePresence } from "motion/react";
+import { API_BASE_URL } from "../api";
 
 import {
   Activity,
@@ -29,7 +30,7 @@ import {
 // 1. API CONFIGURATION
 // ============================================================
 
-const API_URL = "http://127.0.0.1:8000/predict";
+
 
 
 // ============================================================
@@ -470,7 +471,7 @@ export default function PredictionPage({ onPredictionSaved }) {
 
     try {
 
-      const response = await fetch(API_URL, {
+      const response = await fetch(`${API_BASE_URL}/predict`, {
 
         method: "POST",
 
